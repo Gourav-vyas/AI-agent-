@@ -62,8 +62,7 @@ This repository will evolve with every experiment, implementation, and project.
 
 I am sharing my learning journey and project updates.
 
-- **GitHub:** [Your GitHub Profile](https://github.com/)
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
+- **GitHub:** [Your GitHub Profile](https://github.com/Gourav-vyas)
 
 ⭐ If you find this repository interesting, consider giving it a star!
 
